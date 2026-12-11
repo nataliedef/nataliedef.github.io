@@ -75,7 +75,7 @@ work:
 skills:
   - name: Technical Skills
     items:
-      - name: Data Science 
+      - name: Programming / Data Science 
         description: 'Expert in R, Python, SQL, bash/Linux CLI, Git version control'
         percent: 100
         icon: chart-bar
